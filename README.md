@@ -1,9 +1,13 @@
 
 <div align="center">
 
-  Head of Data at Overstone, working with a brilliant team on everything from web scraping to agentic AI systems. 
+  <h3>Head of Data at Overstone.</h3>
+
+  Working with a brilliant team on everything from web scraping to agentic AI systems.
   
   ![Top Languages](./profile/top-langs.svg)
+
+  ⚠️ Everything here is brain coded, with the exception of [fqml](https://github.com/chriswmann/fmql/), which was an early experiment with vibe coding. ⚠️
   
 </div>
 
